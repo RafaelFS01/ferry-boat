@@ -88,7 +88,6 @@ test('inicia sem Central, expõe health e transporta o contrato tipado por gRPC'
     message_id: randomUUID(),
     boat_id: 'ferry-integracao',
     timestamp_coleta: '1794236400000',
-    passageiros: 120,
     navegacao: {
       latitude: -12.9714,
       longitude: -38.5014,

@@ -71,7 +71,6 @@ test('emite a cada 5s, sem antecipacao, com UUIDv4, alias e sequencia por execuc
     assert.ok(packet.propulsao.tensao_bateria_volts);
     assert.equal(packet.timestamp_coleta, packet === samples[0] ? '1794300005000' : '1794300010000');
     assert.equal(packet.rede.tipo_enlace, 0);
-    assert.equal(packet.passageiros, 0);
   }
   assert.notEqual(samples[0].packet_id, samples[1].packet_id);
   service.onModuleDestroy();
